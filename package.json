@@ -1,10 +1,13 @@
 {
-  "name": "ucp-pws",
+  "name": "sicamil",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo ok",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node scripts/seed.js",
+    "db:sync": "node scripts/sync.js"
   },
   "keywords": [],
   "author": "",
